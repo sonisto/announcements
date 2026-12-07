@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "6",
+      "title": "Sonisto Cloud is here",
+      "date": "2026-12-07",
+      "body": "Sync a project folder and see which plugins the other person lacks before they open it.",
+      "url": "/cloud"
+    },
+    {
       "id": "5",
       "title": "Black Friday: Sonisto Pro yearly, 20% off",
       "date": "2026-11-24",
